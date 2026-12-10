@@ -1,0 +1,13 @@
+{
+  "genus_module": "genus/21.18",
+  "profiles": {
+    "pdk": {
+      "default_corner": "ss",
+      "corners": {
+        "ss": {
+          "std_cell": {"filelists": ["/path/to/pdk/std_cell.f"]}
+        }
+      }
+    }
+  }
+}
